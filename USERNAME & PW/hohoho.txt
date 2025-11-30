@@ -1,0 +1,4 @@
+USERNAME : rudi(admin)
+	 : rudi2(kasir)
+	 : rudi3(owner)
+password : password
